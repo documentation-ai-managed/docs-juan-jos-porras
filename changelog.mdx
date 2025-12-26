@@ -1,0 +1,123 @@
+---
+title: Changelog
+description: Review the latest updates, bug fixes, and new features added to Juan José Porras.
+---
+
+## Recent Releases
+
+Stay informed about the latest enhancements to Juan José Porras. You can track changes here to understand new capabilities, improvements, and fixes that help you manage your project documentation effectively.
+
+<Callout kind="info">
+  Subscribe to our RSS feed or follow updates on GitHub to get notified of new releases automatically.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added real-time collaboration for multiple users editing docs simultaneously
+- Introduced version history with diff viewer for tracking changes
+
+## Improvements
+
+- Enhanced search functionality with fuzzy matching and filters
+- Optimized page load times by `>30%` through lazy loading components
+
+## Bug Fixes
+
+- Fixed markdown rendering issues with nested lists
+- Resolved authentication token refresh errors during long sessions
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+## New Features
+
+- Integrated custom themes with brand color support (default: `#3B82F6`)
+- Added export to PDF and Markdown formats directly from the dashboard
+
+## Improvements
+
+- Streamlined sidebar navigation with collapsible sections
+
+## Bug Fixes
+
+- Corrected image upload failures on mobile devices
+- Patched cross-site scripting vulnerability in user inputs
+
+````jsx
+// Example migration for new theme support
+<ThemeProvider color="#3B82F6">
+  <DocumentEditor />
+</ThemeProvider>
+````
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Core documentation editor with MDX support
+- User authentication via `YOUR_API_KEY`
+- Basic project organization with folders and tags
+
+## Breaking Changes
+
+- Updated API endpoints from `/v0/` to `/v1/`
+- Removed legacy YAML frontmatter validation
+
+## Bug Fixes
+
+- Initial stability improvements for editor autosave
+</Update>
+
+## Upcoming Features
+
+Get a preview of what's coming next to Juan José Porras. These enhancements focus on automation and integrations.
+
+<Columns cols={3}>
+  <Card title="AI Assistant" icon="zap" href="#">
+    Generate documentation outlines automatically using AI.
+  </Card>
+  <Card title="Webhook Integrations" icon="plug" href="#">
+    Trigger builds on GitHub pushes.
+  </Card>
+  <Card title="Advanced Analytics" icon="bar-chart-3" href="#">
+    Track document views and engagement metrics.
+  </Card>
+</Columns>
+
+## How to Upgrade
+
+Follow these steps to update to the latest version seamlessly.
+
+<Steps>
+  <Step title="Backup Your Data" icon="database">
+    Export all projects to avoid data loss.
+
+    <Callout kind="tip">
+      Use the built-in export tool in Settings.
+    </Callout>
+  </Step>
+  <Step title="Run Update Command" icon="download">
+````bash
+npm install juanjose-porras@latest
+````
+  </Step>
+  <Step title="Restart Server" icon="refresh-cw">
+    Run `npm run dev` to apply changes.
+  </Step>
+  <Step title="Verify Changes" icon="check-circle">
+    Check the changelog for migration notes and test key features.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="npm" icon="package">
+````bash
+npm update juanjose-porras
+````
+  </Tab>
+  <Tab title="yarn" icon="package">
+````bash
+yarn upgrade juanjose-porras@latest
+````
+  </Tab>
+</Tabs>

@@ -1,0 +1,147 @@
+---
+title: Core Features
+description: Explore the essential tools for managing and structuring your project documentation.
+---
+
+## Overview
+
+Juan José Porras provides powerful tools to organize, collaborate on, and maintain your project documentation. You can structure content with folders, share securely with teams, track changes via version history, and find information quickly with advanced search. These features help you build scalable documentation spaces tailored to your projects.
+
+<Callout kind="info">
+  Start by creating a new documentation space to experience these features firsthand.
+</Callout>
+
+## Document Organization and Folders
+
+Organize your documentation hierarchically using folders and subfolders. Create unlimited nested structures to group related pages, such as API references, user guides, and release notes.
+
+<Steps>
+  <Step title="Create a Folder" icon="folder">
+    Navigate to your documentation space root.
+
+    Click the `New Folder` button.
+
+    Enter a name like `API Reference` and select a color for easy identification.
+  </Step>
+  <Step title="Add Pages" icon="file-text">
+    Inside the folder, click `New Page`.
+
+    Choose a template, such as Markdown or MDX, and start writing.
+  </Step>
+  <Step title="Rearrange" icon="move">
+    Drag and drop folders or pages to reorder your structure.
+  </Step>
+</Steps>
+
+```mermaid
+graph TD
+    A[Root] --> B[Guides]
+    A --> C[API]
+    B --> D[Quickstart]
+    B --> E[Advanced]
+    C --> F[Endpoints]
+    C --> G[Auth]
+```
+
+This structure keeps your docs intuitive and scalable.
+
+## Collaboration and Sharing Options
+
+Invite team members and control access levels. Share publicly or restrict to specific users.
+
+<Tabs>
+  <Tab title="Team Invite" icon="users">
+    Generate invite links with roles: `admin`, `editor`, or `viewer`.
+
+    ```javascript
+    // Example invite API call
+    const response = await fetch('https://api.example.com/invites', {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` },
+      body: JSON.stringify({
+        email: 'team@company.com',
+        role: 'editor'
+      })
+    });
+    ```
+  </Tab>
+  <Tab title="Public Share" icon="globe">
+    Toggle public access for read-only viewing.
+
+    Customize the share URL: `https://docs.example.com/your-space`.
+  </Tab>
+  <Tab title="Private Link" icon="lock">
+    Create expiring links for external reviewers.
+
+    Set permissions to `view-only` with password protection.
+  </Tab>
+</Tabs>
+
+## Version History and Editing Tools
+
+Track every change with automatic version history. Revert edits, compare diffs, and restore previous versions.
+
+<Expandable title="View Version History" default-open="true">
+  Right-click a page and select `View History`.
+
+  Each version shows the editor, timestamp, and changes.
+
+  ```bash
+  # CLI example for advanced users
+  jjporras docs history --page=api-endpoints
+  # Output: v1.2 (2024-10-15), v1.1 (2024-10-10)
+  ```
+</Expandable>
+
+Use the rich text editor for markdown, embeds, and custom components. Preview changes in real-time.
+
+<Callout kind="tip">
+  Enable `auto-save` in settings to never lose work.
+</Callout>
+
+## Search and Filtering Capabilities
+
+Find content instantly with full-text search across your entire space. Filter by folder, tag, or author.
+
+| Filter Type | Description | Example |
+|-------------|-------------|---------|
+| Keyword | Matches titles and body | `authentication` |
+| Folder | Scope to specific areas | `API/` |
+| Tags | Custom labels | `#feature`, `#bugfix` |
+| Date | Recent changes | `>2024-10-01` |
+
+```javascript
+// Search API example
+const results = await fetch('https://api.example.com/search?q=auth&folder=API');
+console.log(results); // Filtered docs
+```
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Start Organizing" icon="folder" href="#document-organization-and-folders">
+    Set up your first folder structure.
+  </Card>
+  <Card title="Invite Collaborators" icon="users" href="#collaboration-and-sharing-options">
+    Add your team today.
+  </Card>
+  <Card title="Explore Search" icon="search" href="#search-and-filtering-capabilities">
+    Master quick navigation.
+  </Card>
+</Columns>
+
+<CodeGroup tabs="Markdown,MDX">
+```markdown
+# My First Doc
+
+Content here.
+```
+
+```jsx
+import { Callout } from './components';
+
+# Enhanced Doc
+
+<Callout kind="success">Great job!</Callout>
+```
+</CodeGroup>

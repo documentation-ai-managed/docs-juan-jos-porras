@@ -1,0 +1,101 @@
+---
+title: Introduction to Juan José Porras
+description: Discover Juan José Porras, a documentation platform designed for organizing and managing project documentation efficiently.
+---
+
+## Overview
+
+Juan José Porras helps you organize and manage all your project documentation in one centralized space. You create structured docs sites with Markdown, MDX components, and custom themes. Build professional documentation quickly without managing complex deployments.
+
+<Callout kind="info">
+  Start by creating your first project to experience the streamlined workflow.
+</Callout>
+
+## Key Features
+
+Juan José Porras offers powerful tools to enhance your documentation workflow.
+
+<Columns cols={3}>
+  <Card title="Markdown & MDX Support" icon="edit-3" href="/quickstart">
+    Write docs using familiar Markdown syntax enhanced with interactive MDX components like tabs, steps, and cards.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="/configuration">
+    Track changes with built-in Git integration. Collaborate seamlessly with team members.
+  </Card>
+  <Card title="Custom Themes" icon="palette" href="/authentication">
+    Apply your brand colors, such as `#3B82F6`, and customize layouts for a unique look.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes with these steps.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Visit `https://juanjosePorras.com` and create your account using email or GitHub.
+  </Step>
+  <Step title="Create Project" icon="plus">
+    Click "New Project" and select a template. Name it "My Docs Site".
+  </Step>
+  <Step title="Add First Page" icon="file-text">
+    Edit `introduction.mdx` with your content. Preview changes live.
+  </Step>
+  <Step title="Publish" icon="globe">
+    Deploy your site with one click. Share the live URL with your team.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="CLI,API">
+  ```bash
+  # Install CLI
+  npm install -g @juanjosePorras/cli
+
+  # Create new project
+  juanjosePorras create my-docs --template=docs
+  ```
+  ```javascript
+  // API example to create project
+  const response = await fetch('https://api.juanjosePorras.com/projects', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_API_KEY' },
+    body: JSON.stringify({ name: 'My Docs Site', template: 'docs' })
+  });
+  ```
+</CodeGroup>
+
+## Use Cases
+
+Explore how teams use Juan José Porras for various projects.
+
+<Tabs>
+  <Tab title="Open Source" icon="github">
+    Document your GitHub repositories with auto-syncing pages. Include code examples and changelogs.
+
+    ```markdown
+    ## Changelog
+    See release notes for updates.
+    ```
+  </Tab>
+  <Tab title="Internal Docs" icon="shield">
+    Manage company wikis with role-based access. Use steps for onboarding guides.
+  </Tab>
+  <Tab title="API Reference" icon="code">
+    Build interactive API docs with request/response examples and parameter tables.
+  </Tab>
+</Tabs>
+
+## Next Steps
+
+<ExpandableGroup>
+  <Expandable title="Explore Advanced Features" default-open="true">
+    Dive into custom components, webhooks, and integrations. Check the <a href="/configuration">Configuration</a> guide for details.
+  </Expandable>
+  <Expandable title="Need Help?">
+    Visit the <a href="/quickstart">Quickstart</a> or <a href="/authentication">Authentication</a> pages. Join our community forum for support.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="tip">
+  Ready to build? Head to the [Quickstart](/quickstart) for hands-on setup.
+</Callout>
